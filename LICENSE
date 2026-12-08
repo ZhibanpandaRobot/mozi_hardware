@@ -1,0 +1,18 @@
+MOZI 硬件与机械结构 · 许可范围 / Licensing Scope
+
+1. 原创 3D 模型仅限非商业使用。
+   model/ 下的原创 STL 模型（含标零工装）及包含这些模型的 3MF 打印项目，
+   按 model/LICENSE.md 授权，不适用 GPL。未经权利人事先书面授权，
+   严禁商业使用，包括销售文件或打印件、商业生产、付费代打及整机套件销售。
+
+2. 本仓库有权授权的原创文档（包括打印说明）继续适用 GNU GPL v3.0。
+   GPL 原文见 LICENSES/GPL-3.0.txt。该文档许可不授予模型商业使用权。
+
+3. 第三方材料及权属尚待确认的内容不因出现在本仓库而获得授权。
+   详见 THIRD_PARTY_NOTICES.md。
+
+Original STL models and 3MF projects containing them are licensed for
+non-commercial use only under model/LICENSE.md, not under the GPL.
+Original documentation that the project has the right to license remains
+under GNU GPL v3.0 (LICENSES/GPL-3.0.txt). See THIRD_PARTY_NOTICES.md
+for third-party materials and assets whose rights need verification.
