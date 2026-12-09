@@ -20,15 +20,25 @@ MOZI（墨子）是智伴熊猫推出的桌面级双足人形机器人开发平�
 
 ### 实机演示
 
-| 侧向行走 | 翻倒起立 |
+| 行走 | 起身 |
 | :---: | :---: |
-| ![侧向行走](docs/media/mozi_sidewalk.gif) | ![翻倒起立](docs/media/mozi_standup.gif) |
-| MOZI 在窄通道中平稳侧向行走 | MOZI 翻倒后自主四点支撑并重新站立 |
+| ![行走](docs/media/mozi_walk.gif) | ![起身](docs/media/mozi_standup.gif) |
+| MOZI 行走演示 | MOZI 从地面起身 |
 
-| 闪身步动作模仿 | 立定跳远 |
+| 快跑 | 立定跳远 |
 | :---: | :---: |
-| <img src="docs/media/mozi_shanshenbu.gif" alt="闪身步动作模仿" width="270"> | <img src="docs/media/mozi_long_jump.gif" alt="立定跳远" width="270"> |
-| MOZI 实时演绎闪身步舞蹈模仿 | MOZI 蓄力跨箱立定跳远并稳健落地 |
+| <img src="docs/media/mozi_run.gif" alt="快跑" width="270"> | <img src="docs/media/mozi_long_jump.gif" alt="立定跳远" width="270"> |
+| MOZI 快跑演示 | MOZI 从静止位置向前跳跃 |
+
+| 侧翻 | 后空翻 |
+| :---: | :---: |
+| <img src="docs/media/mozi_side_flip.gif" alt="侧翻" width="270"> | <img src="docs/media/mozi_backflip.gif" alt="后空翻" width="270"> |
+| MOZI 侧翻演示 | MOZI 后空翻演示 |
+
+| 吊单杠 | 踢腿 |
+| :---: | :---: |
+| <img src="docs/media/mozi_bar_hang.gif" alt="吊单杠" width="270"> | <img src="docs/media/mozi_leg_kick.gif" alt="踢腿" width="270"> |
+| MOZI 悬挂在单杠上 | MOZI 踢腿演示 |
 
 产品照片和动图的来源与使用范围见[资产来源与权利说明](THIRD_PARTY_NOTICES.md)。更多动作见 [MOZI 产品页](https://www.zhibanpanda.com/mozi)。
 
@@ -54,6 +64,7 @@ MOZI（墨子）是智伴熊猫推出的桌面级双足人形机器人开发平�
 | 文档 | 内容与适用范围 |
 | --- | --- |
 | [墨子机器人 v1.0 装机指导手册](assemble/墨子机器人v1.0_装机指导手册.pdf) | 整机机械装配作业指导，包含舵机准备、零件安装和整机检查；手册文件名标注 v1.0，具体硬件兼容性需确认 |
+| [在线组装指导视频](https://www.bilibili.com/video/BV1nqCazJExA/?share_source=copy_web&vd_source=abc19830a401031f8a6c417236d9198e) | Bilibili 在线机械组装演示 |
 | [MOZI 硬件 V3.0 装配与上电指南](assemble/MOZI_硬件_V3.0装配与上电指南.pdf) | V3.0 舵机转接板接线、上电检查、首次开机和充电 |
 
 > 装机指导手册页面标有“Confidential”。公开发布前须由权利人确认该文件及其内容可公开分发，详见[资产来源与权利说明](THIRD_PARTY_NOTICES.md)。
@@ -68,5 +79,5 @@ MOZI（墨子）是智伴熊猫推出的桌面级双足人形机器人开发平�
 
 欢迎通过 Issue 反馈问题或提交改进；提交前请阅读[贡献指南](CONTRIBUTING.md)和[安全政策](SECURITY.md)。
 
-- **原创 3D 模型仅限非商业使用。** 未经权利人事先书面授权，不得销售模型、商业生产、付费代打或销售打印件及整机套件。
+- **原创 3D 模型仅限非商业使用。** 未经权利人事先书面授权，不得销售模型、商业生产、付费代打或销售打印件及整机套件。 详见[原创 3D 模型许可](model/LICENSE.md)。
 - **原创文档**继续采用 [GNU GPL v3.0](LICENSES/GPL-3.0.txt)。完整适用范围见[根目录许可声明](LICENSE)；第三方内容和权属待确认的资产见[资产来源与权利说明](THIRD_PARTY_NOTICES.md)。

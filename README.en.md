@@ -20,15 +20,25 @@ This repository contains 3D-printable structural parts and mechanical assembly, 
 
 ### Robot demos
 
-| Sideways walking | Fall recovery & stand-up |
+| Walking | Stand-up |
 | :---: | :---: |
-| ![Sideways walking](docs/media/mozi_sidewalk.gif) | ![Fall recovery and stand-up](docs/media/mozi_standup.gif) |
-| MOZI sidestepping smoothly through a narrow gap | MOZI recovering from a fall back to upright stance |
+| ![Walking](docs/media/mozi_walk.gif) | ![Stand-up](docs/media/mozi_standup.gif) |
+| MOZI demonstrating its walking gait | MOZI getting up from the ground |
 
-| ShanShenBu dance imitation | Standing long jump |
+| Running | Standing long jump |
 | :---: | :---: |
-| <img src="docs/media/mozi_shanshenbu.gif" alt="ShanShenBu dance imitation" width="270"> | <img src="docs/media/mozi_long_jump.gif" alt="Standing long jump" width="270"> |
-| MOZI performing the ShanShenBu dance imitation | MOZI leaping across a gap and sticking the landing |
+| <img src="docs/media/mozi_run.gif" alt="Running" width="270"> | <img src="docs/media/mozi_long_jump.gif" alt="Standing long jump" width="270"> |
+| MOZI running at speed | MOZI jumping forward from a standstill |
+
+| Side flip | Backflip |
+| :---: | :---: |
+| <img src="docs/media/mozi_side_flip.gif" alt="Side flip" width="270"> | <img src="docs/media/mozi_backflip.gif" alt="Backflip" width="270"> |
+| MOZI performing a side flip | MOZI performing a backflip |
+
+| Horizontal bar hang | Kick |
+| :---: | :---: |
+| <img src="docs/media/mozi_bar_hang.gif" alt="Horizontal bar hang" width="270"> | <img src="docs/media/mozi_leg_kick.gif" alt="Kick" width="270"> |
+| MOZI hanging from a horizontal bar | MOZI demonstrating a kick |
 
 See [asset provenance](THIRD_PARTY_NOTICES.md) for the source and scope of use of the product photos and GIFs. More demos are available on the [MOZI product page](https://www.zhibanpanda.com/mozi).
 
@@ -54,6 +64,7 @@ The assembly documents are currently available in Chinese only. English versions
 | Document | Contents and scope |
 | --- | --- |
 | [MOZI robot v1.0 assembly manual](assemble/墨子机器人v1.0_装机指导手册.pdf) | Mechanical assembly instructions, including servo preparation, part installation and final checks. The filename identifies the manual as v1.0; hardware compatibility must be confirmed. |
+| [Online assembly guide video](https://www.bilibili.com/video/BV1nqCazJExA/?share_source=copy_web&vd_source=abc19830a401031f8a6c417236d9198e) | Bilibili online mechanical assembly demonstration |
 | [MOZI hardware V3.0 assembly and power-on guide](assemble/MOZI_硬件_V3.0装配与上电指南.pdf) | V3.0 servo adapter board wiring, pre-power checks, initial power-on and charging. |
 
 > Pages of the robot assembly manual are marked “Confidential”. Before public release, the rights holder must confirm permission to distribute the file and its contents; see [asset provenance](THIRD_PARTY_NOTICES.md).
@@ -68,5 +79,5 @@ Use the guide's diagrams and servo IDs rather than identifying connectors by col
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
-- **Original 3D models are for non-commercial use only.** Selling model files, commercial manufacturing, paid printing, and selling printed parts or robot kits require prior written permission.
+- **Original 3D models are for non-commercial use only.** Selling model files, commercial manufacturing, paid printing, and selling printed parts or robot kits require prior written permission from the rights holders. See the [original 3D model license](model/LICENSE.md).
 - **Original documentation** remains under [GNU GPL v3.0](LICENSES/GPL-3.0.txt). See the [licensing scope](LICENSE) and [asset provenance](THIRD_PARTY_NOTICES.md) for third-party material and assets whose rights need verification.
