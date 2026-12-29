@@ -44,10 +44,13 @@ MOZI（墨子）是智伴熊猫推出的桌面级双足人形机器人开发平�
 
 ## 从这里开始
 
+> **安装前必读：** 请务必仔细阅读 [MOZI Runtime Wiki](https://github.com/ZhibanpandaRobot/mozi_runtime/wiki) 中的全部内容。
+
 1. 阅读[打印指南](model/打印指南.md)，根据打印机尺寸与材料选择 3MF 项目或自行排布 STL 文件。
-2. 参考[整机装机指导手册](assemble/墨子机器人v1.0_装机指导手册.pdf)准备零件、舵机和工具，并按图示进行机械装配；使用前须确认其与手中结构件和硬件的兼容性。
-3. 阅读 [V3.0 硬件装配与上电指南](assemble/MOZI_硬件_V3.0装配与上电指南.pdf)，核对配件、接线、上电检查及充电说明。上电前逐项检查，首次上电时稳固支撑机器人并使双脚离地。
-4. 仿真和强化学习相关资料参见配套项目 [mozi_rl](https://github.com/ZhibanpandaRobot/mozi_rl)。该项目使用的模型版本可能不同，请先核对兼容性。
+2. **机械装配前**，请对照 [MOZI Runtime Wiki](https://github.com/ZhibanpandaRobot/mozi_runtime/wiki) 中的操作流程，逐项确认系统镜像已烧录、各舵机的编号已正确设置，其他准备工作也已完成。
+3. 参考[整机装机指导手册](assemble/墨子机器人v1.0_装机指导手册.pdf)准备零件、舵机和工具，并按图示进行机械装配；使用前须确认其与手中结构件和硬件的兼容性。
+4. 阅读 [V3.0 硬件装配与上电指南](assemble/MOZI_硬件_V3.0装配与上电指南.pdf)，核对配件、接线、上电检查及充电说明。上电前逐项检查，首次上电时稳固支撑机器人并使双脚离地。
+5. 仿真和强化学习相关资料参见配套项目 [mozi_rl](https://github.com/ZhibanpandaRobot/mozi_rl)。该项目使用的模型版本可能不同，请先核对兼容性。
 
 ## 仓库内容
 

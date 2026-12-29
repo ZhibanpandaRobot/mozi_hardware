@@ -44,10 +44,13 @@ See [asset provenance](THIRD_PARTY_NOTICES.md) for the source and scope of use o
 
 ## Getting started
 
+> **Required reading before installation:** Read the entire [MOZI Runtime Wiki](https://github.com/ZhibanpandaRobot/mozi_runtime/wiki) carefully before you begin.
+
 1. Read the [3D printing guide](model/打印指南.md) (Chinese). Select the 3MF projects or arrange the STL parts for your printer.
-2. Use the [robot assembly manual](assemble/墨子机器人v1.0_装机指导手册.pdf) (Chinese) to prepare parts, servos and tools and assemble the robot. Verify compatibility with your parts and hardware first.
-3. Read the [V3.0 hardware assembly and power-on guide](assemble/MOZI_硬件_V3.0装配与上电指南.pdf) (Chinese), including wiring, pre-power checks and charging instructions. Securely support the robot with its feet off the ground for the first power-on.
-4. For simulation and reinforcement learning, see [mozi_rl](https://github.com/ZhibanpandaRobot/mozi_rl). Verify model and hardware versions before combining projects.
+2. **Before assembling the robot**, follow the instructions in the [MOZI Runtime Wiki](https://github.com/ZhibanpandaRobot/mozi_runtime/wiki) to verify that you have flashed the system image, assigned the correct ID to each servo, and completed all other preparation steps.
+3. Use the [robot assembly manual](assemble/墨子机器人v1.0_装机指导手册.pdf) (Chinese) to prepare parts, servos and tools and assemble the robot. Verify compatibility with your parts and hardware first.
+4. Read the [V3.0 hardware assembly and power-on guide](assemble/MOZI_硬件_V3.0装配与上电指南.pdf) (Chinese), including wiring, pre-power checks and charging instructions. Securely support the robot with its feet off the ground for the first power-on.
+5. For simulation and reinforcement learning, see [mozi_rl](https://github.com/ZhibanpandaRobot/mozi_rl). Verify model and hardware versions before combining projects.
 
 ## Contents
 
